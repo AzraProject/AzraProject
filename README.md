@@ -1,133 +1,258 @@
-&#x20;\<div align="center">
+ <div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:171300,100\:FFD500&height=220&section=header&text=AMIR&fontSize=70&fontColor=FFD500&fontAlignY=38&desc=PROGRAMMER%20%7C%20AZRA%20CREATOR%20%7C%20BUILDER&descAlignY=60&descSize=15&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:050505,50:171300,100\:FFD500\&height=220\&section=header\&text=AMIR\&fontSize=70\&fontColor=FFD500\&fontAlignY=38\&desc=PROGRAMMER%20%7C%20AZRA%20CREATOR%20%7C%20BUILDER\&descAlignY=60\&descSize=15\&animation=fadeIn)" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:030303,45:171000,75:392600,100:FFD500&height=240&section=header&text=AZRA&fontSize=90&fontColor=FFD500&fontAlignY=38&desc=PROGRAMMING%20LANGUAGE%20PROJECT&descSize=16&descColor=FFFFFF&descAlignY=60&animation=fadeIn" width="100%" />
 
-\<a href="[https://github.com/YOUR_USERNAME](https://github.com/YOUR_USERNAME)">
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=FFD500&center=true&vCenter=true&width=650&lines=Building+ideas+into+reality.;Exploring+programming+language+design.;Creating+AZRA+Programming+Language.;Think.+Build.+Evolve](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=18\&duration=3000\&pause=1000\&color=FFD500\&center=true\&vCenter=true\&width=650\&lines=Building+ideas+into+reality.;Exploring+programming+language+design.;Creating+AZRA+Programming+Language.;Think.+Build.+Evolve)." alt="Typing SVG" />
-\</a>
+<br/>
 
-\<br/>
+# AZRA PROJECT
 
+### STRUCTURE FIRST. BUILT TO EVOLVE.
 
-\
+**An Independent Programming Language Research & Development Project**
 
+<br/>
 
-\</div>
+[![Website](https://img.shields.io/badge/WEBSITE-AZRALANG.ONLINE-080808?style=for-the-badge&logo=googlechrome&logoColor=FFD500)](https://azralang.online)
+[![GitHub](https://img.shields.io/badge/GITHUB-AZRAPROJECT-080808?style=for-the-badge&logo=github&logoColor=FFD500)](https://github.com/AzraProject)
+[![Specification](https://img.shields.io/badge/SPECIFICATION-EXPLORE-080808?style=for-the-badge&logo=readthedocs&logoColor=800080)](https://azralang.online/en-vers1)
+
+<br/>
+
+[**Explore AZRA**](https://azralang.online) · [**Playground**](https://azralang.online/main) · [**Specification**](https://azralang.online/en-vers1) · [**Research**](https://azralang.online/blog/) · [**Community**](https://azralang.online/community.html)
+
+</div>
 
 ---
 
-## `01` — ABOUT ME
+<div align="center">
 
-```yaml
-name: Amir
-role:
-  - Programmer
-  - Student
-  - Independent Project Developer
+`LANGUAGE DESIGN` &nbsp; ◆ &nbsp; `SOURCE STRUCTURE` &nbsp; ◆ &nbsp; `COMPILER RESEARCH`
 
-interests:
-  - Programming Language Design
-  - Compiler Architecture
-  - Software Engineering
-  - Web Development
-  - Artificial Intelligence
+</div>
 
-current_focus:
-  - AZRA Programming Language
-  - Software Projects
-  - Learning and Experimentation
+## 01 — THE PROJECT
 
-mindset: "Think beyond the ordinary."
+**AZRA** is an independent programming language research and development project exploring distinctive syntax, explicit source-code structure, and alternative approaches to language architecture.
+
+The project brings together language documentation, an interactive playground, technical research, and an evolving public development repository.
+
+AZRA is built around a long-term ambition: to investigate new ways of expressing program structure and designing programming languages.
+
+Its compiler and execution infrastructure remain areas of development. Documented concepts and proposed capabilities should not be confused with completed implementation.
+
+## 02 — OUR VISION
+
+> Explore the foundations of programming. Rethink how code is structured. Build something that can evolve.
+
+AZRA investigates how programming language design can make source structure, declarations, and execution assumptions more explicit.
+
+Our long-term objectives include:
+
+- Developing a distinctive programming language.
+- Defining consistent syntax and structural rules.
+- Exploring alternative declaration and control-flow models.
+- Investigating compiler architecture and language tooling.
+- Building accessible tools for experimenting with AZRA.
+- Encouraging technical research and community collaboration.
+
+## 03 — LANGUAGE DESIGN
+
+AZRA explores a collection of documented language concepts.
+
+| Concept | Purpose |
+|---|---|
+| `Imvoke` | Execution-context declaration |
+| `World-type` | Environment declaration |
+| Indexed variables | Distinctive variable declaration model |
+| Dash-delimited declarations | Explicit declaration boundaries |
+| DBS | Dash-based structural separator concept |
+| `Class` and `Method` | Object-oriented language constructs |
+| `is`, `reply`, `shoot`, `wall()` | Conditional and control-flow constructs |
+| `Extract` and `Submit` | Documented output and source-processing constructs |
+
+For exact grammar and language rules, refer to the [official specification](https://azralang.online/en-vers1).
+
+## 04 — A LOOK AT AZRA
+
+An illustrative excerpt based on the documented syntax:
+
+```azra
+Imvoke(:"system/64/user")
+World-type(:Azra | [ip=127.0.0.1])
+
+-0value = 42-
+
+Extract(:@0)
+
+Submit(:1.azr)
 ```
 
-I'm a programmer interested in building software, exploring programming language architecture, and turning ambitious ideas into real projects.
+This example illustrates documented syntax; it does not imply that every construct is supported by a completed production compiler.
 
-I enjoy understanding how systems work, experimenting with new concepts, and developing things from the ground up.
+<div align="center">
 
-## `02` — FEATURED PROJECTS
+[**OPEN THE PLAYGROUND →**](https://azralang.online/main)
 
-\<div align="center">
+</div>
 
-\<a href="[https://github.com/AzraProject/Azralang](https://github.com/AzraProject/Azralang)">
-\<img src="[https://github-readme-stats.vercel.app/api/pin/?username=AzraProject&repo=Azralang&theme=dark&bg_color=080808&title_color=FFD500&text_color=E5E5E5&icon_color=FFD500&border_color=403500](https://github-readme-stats.vercel.app/api/pin/?username=AzraProject\&repo=Azralang\&theme=dark\&bg_color=080808\&title_color=FFD500\&text_color=E5E5E5\&icon_color=FFD500\&border_color=403500)" />
-\</a>
+## 05 — THE RESEARCH AREAS
 
-\</div>
+<details>
+<summary><strong>Programming Language Design</strong></summary>
 
-### AZRA — Programming Language
+Syntax, grammar, declarations, semantics, and language ergonomics.
 
-An independent programming language research and development project.
+</details>
 
-Exploring distinctive syntax, explicit source structure, language architecture, and compiler engineering.
+<details>
+<summary><strong>Compiler Architecture</strong></summary>
 
-[Website](https://azralang.online) · [Specification](https://azralang.online/en-vers1) · [Playground](https://azralang.online/main) · [Repository](https://github.com/AzraProject/Azralang)
+Research and development directions involving lexical analysis, parsing, AST construction, and execution infrastructure.
 
-### KALAGH PAR — Skill Exchange Platform
+</details>
 
-A platform project focused on connecting people through knowledge and skill exchange.
+<details>
+<summary><strong>Structural Validation</strong></summary>
 
-[Website](https://kalaghpar.com)
+Investigating how explicit source-code rules can be represented and checked mechanically.
 
-## `03` — TECHNOLOGY & INTERESTS
+</details>
 
-\<div align="center">
+<details>
+<summary><strong>Developer Ecosystem</strong></summary>
 
+Documentation, playground improvements, testing, diagnostics, and future language tooling.
 
+</details>
 
+## 06 — DEVELOPMENT STATUS
 
+AZRA is an evolving research and development project.
 
+| Area | Status |
+|---|---|
+| Language vision | Established |
+| Initial specification | Published |
+| Official website | Available |
+| Browser playground | Available |
+| Research documentation | Available |
+| Public repository | Available |
+| Lexer and parser | Development direction |
+| AST infrastructure | Development direction |
+| Standalone compiler | Development direction |
+| Formal verification tools | Research direction |
 
-\
+Implementation status should be updated as verifiable code and tests become available.
 
+## 07 — PROJECT ROADMAP
 
-\</div>
+**01 / FOUNDATIONS**
 
-**Areas I explore**
+Refine syntax, terminology, grammar, and language documentation.
 
-- Programming language design
-- Lexer, parser and compiler concepts
-- Backend and frontend development
-- Software architecture
-- Technical research and documentation
+**02 / INFRASTRUCTURE**
 
-## `04` — GITHUB ACTIVITY
+Maintain the website, playground, and technical resources.
 
-\<div align="center">
+**03 / OPEN DEVELOPMENT**
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&bg_color=080808&title_color=FFD500&text_color=E5E5E5&icon_color=FFD500&ring_color=FFD500](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME\&show_icons=true\&hide_border=true\&bg_color=080808\&title_color=FFD500\&text_color=E5E5E5\&icon_color=FFD500\&ring_color=FFD500)" /> \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&bg_color=080808&title_color=FFD500&text_color=E5E5E5](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME\&layout=compact\&hide_border=true\&bg_color=080808\&title_color=FFD500\&text_color=E5E5E5)" />
+Improve repository organization, testing, and contribution workflows.
 
-\<br/>
+**04 / COMPILER RESEARCH**
 
-\<img width="75%" src="[https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=dark&hide_border=true&background=080808&ring=FFD500&fire=FFD500&currStreakLabel=FFD500&sideLabels=E5E5E5&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=888888](https://streak-stats.demolab.com?user=YOUR_USERNAME\&theme=dark\&hide_border=true\&background=080808\&ring=FFD500\&fire=FFD500\&currStreakLabel=FFD500\&sideLabels=E5E5E5\&currStreakNum=FFFFFF\&sideNums=FFFFFF\&dates=888888)" />
+Investigate lexer, parser, AST, and execution architecture.
 
-\</div>
+**05 / DEVELOPER ECOSYSTEM**
 
-## `05` — CURRENT DIRECTION
+Explore diagnostics, editor support, learning resources, and language tooling.
 
-```text
-[ IN PROGRESS ]
+These are development directions, not guaranteed release dates.
 
-> Building AZRA
-> Exploring compiler architecture
-> Developing software projects
-> Improving engineering skills
-> Learning through experimentation
-```
+## 08 — EXPLORE THE PROJECT
 
-## `06` — CONNECT
+<div align="center">
 
-\<div align="center">
+<a href="https://azralang.online">
+<img src="https://img.shields.io/badge/01%20%20OFFICIAL%20WEBSITE-080808?style=for-the-badge&labelColor=FFD500&color=080808" />
+</a>
 
+<a href="https://azralang.online/en-vers1">
+<img src="https://img.shields.io/badge/02%20%20LANGUAGE%20SPECIFICATION-080808?style=for-the-badge&labelColor=800080&color=080808" />
+</a>
 
-\
+<a href="https://azralang.online/main">
+<img src="https://img.shields.io/badge/03%20%20INTERACTIVE%20PLAYGROUND-080808?style=for-the-badge&labelColor=FFD500&color=080808" />
+</a>
 
+<a href="https://azralang.online/blog/">
+<img src="https://img.shields.io/badge/04%20%20RESEARCH%20BLOG-080808?style=for-the-badge&labelColor=800080&color=080808" />
+</a>
 
-\<br/>
+<a href="https://azralang.online/community.html">
+<img src="https://img.shields.io/badge/05%20%20COMMUNITY-080808?style=for-the-badge&labelColor=FFD500&color=080808" />
+</a>
 
-**BUILD. EXPLORE. EVOLVE.**
+</div>
 
-\<sub>Focused on ideas that deserve to become reality.\</sub>
+## 09 — REPOSITORY DOCUMENTATION
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0\:FFD500,50:171300,100:050505&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0\:FFD500,50:171300,100:050505\&height=110\&section=footer)" width="100%" />
+| Resource | Description |
+|---|---|
+| [README](https://github.com/AzraProject/Azralang) | Main language repository |
+| [Project Overview](https://github.com/AzraProject/Azralang/blob/main/docs/PROJECT_OVERVIEW.md) | Project architecture and overview |
+| [Research Directions](https://github.com/AzraProject/Azralang/blob/main/docs/RESEARCH_DIRECTIONS.md) | Research interests |
+| [Contributing](https://github.com/AzraProject/Azralang/blob/main/CONTRIBUTING.md) | Contribution guidelines |
+| [Code of Conduct](https://github.com/AzraProject/Azralang/blob/main/CODE_OF_CONDUCT.md) | Community standards |
+| [Security](https://github.com/AzraProject/Azralang/blob/main/SECURITY.md) | Security reporting |
 
-\</div>
+## 10 — JOIN THE JOURNEY
+
+AZRA welcomes thoughtful contributions and constructive technical discussion.
+
+Areas where contributors can help:
+
+- Language syntax and grammar.
+- Compiler architecture.
+- Lexer, parser, and AST development.
+- Testing and validation.
+- Documentation and tutorials.
+- Research and technical review.
+- Website and playground improvements.
+
+Start by exploring the [repository](https://github.com/AzraProject/Azralang), reading the [specification](https://azralang.online/en-vers1), and reviewing the contribution guidelines.
+
+## PROJECT INFORMATION
+
+| Field | Details |
+|---|---|
+| Project | AZRA Programming Language |
+| Organization | AzraProject |
+| Category | Programming Language Research & Development |
+| Project Origin | Spring 2025 |
+| Website | [azralang.online](https://azralang.online) |
+| Main Repository | [AzraProject/Azralang](https://github.com/AzraProject/Azralang) |
+| Contact | [info@azralang.online](mailto:info@azralang.online) |
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050505,50:171300,100:FFD500&height=2&section=footer" width="100%" />
+
+<br/>
+
+# AZRA
+
+### THINK. STRUCTURE. BUILD. EVOLVE.
+
+**A new direction begins with a different way of thinking.**
+
+<br/>
+
+[WEBSITE](https://azralang.online) &nbsp; ◆ &nbsp; [GITHUB](https://github.com/AzraProject) &nbsp; ◆ &nbsp; [PLAYGROUND](https://azralang.online/main)
+
+<br/>
+
+<sub>AZRA PROJECT · EST. 2025</sub>
+
+</div>
